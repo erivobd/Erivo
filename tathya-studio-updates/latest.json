@@ -1,7 +1,7 @@
 {
   "appId": "com.erivobd.tathyastudio",
-  "versionCode": 2,
-  "versionName": "2.0.1-beta",
-  "apkUrl": "",
-  "releaseNotes": "Tathya Studio 2.0 Beta-এর প্রাথমিক সংস্করণ।"
+  "versionCode": 3,
+  "versionName": "2.0.2-beta",
+  "apkUrl": "https://github.com/erivobd/tathya-studio-2/releases/download/v2.0.2-beta/tathya-studio-2.apk",
+  "releaseNotes": "নতুন Liquid Glass UI, অ্যানিমেটেড ক্যাট সহকারী এবং GitHub Releases-ভিত্তিক ইন-অ্যাপ আপডেট ব্যবস্থা।"
 }
